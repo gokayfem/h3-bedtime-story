@@ -148,3 +148,25 @@ Before a public child-facing deployment, review the included privacy and terms p
 ## License
 
 No license has been granted yet. Add a license before redistributing or accepting external contributions.
+
+## Citation
+
+If you use this repository in your work, please cite it using the BibTeX below or the [citation metadata](CITATION.cff). Please also cite any third-party work you use.
+
+Repository maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2026h3bedtimestory,
+  author       = {Gökay Aydoğan},
+  title        = {{Storytime}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/gokayfem/h3-bedtime-story}},
+  note         = {GitHub repository, fal.ai},
+  url          = {https://github.com/gokayfem/h3-bedtime-story}
+}
+```
+
+</details>
